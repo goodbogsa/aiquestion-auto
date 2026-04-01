@@ -20,9 +20,9 @@ spring:
   # 数据库配置
   # todo 需替换配置
   datasource:
-    url: jdbc:postgresql://39.102.75.66/aiquestoin?useSSL=false&serverTimezone=UTC
+    url: jdbc:postgresql://xxx/aiquestoin?useSSL=false&serverTimezone=UTC
     username: postgres
-    password: 20021020eqiq
+    password: xxx
     type: com.alibaba.druid.pool.DruidDataSource
     driverClassName: org.postgresql.Driver
   # Redis 配置
@@ -111,7 +111,7 @@ langchain4j:
     streaming-chat-model:
       base-url: https://api.deepseek.com
       max-tokens: 8192
-      api-key: sk-1311cb00a6714788ac671eb3a1c93782
+      api-key: xxx
       model-name: ddeepseek-chat
       log-requests: true
       log-responses: true
@@ -121,7 +121,7 @@ langchain4j:
 deepseek:
   api:
     base-url: https://api.deepseek.com
-    key: sk-1311cb00a6714788ac671eb3a1c93782   # 建议使用环境变量替换，例如：${DEEPSEEK_API_KEY}
+    key: xxx  # 建议使用环境变量替换，例如：${DEEPSEEK_API_KEY}
     model: deepseek-chat
     timeout-seconds: 60
     max-tokens: 8192
