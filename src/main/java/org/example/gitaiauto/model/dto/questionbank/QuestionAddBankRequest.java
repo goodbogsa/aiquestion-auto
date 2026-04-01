@@ -1,0 +1,32 @@
+package org.example.gitaiauto.model.dto.questionbank;
+
+import lombok.Data;
+
+import java.io.Serializable;
+
+/**
+ * 添加题库请求类
+ *
+ * @author zhentao-Liu
+ */
+@Data
+public class QuestionAddBankRequest implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /**
+     * 标题
+     */
+    private String title;
+
+    /**
+     * 描述
+     */
+    private String description;
+
+    /**
+     * 图片
+     */
+    private String picture;
+
+}
